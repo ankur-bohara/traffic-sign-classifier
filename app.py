@@ -54,4 +54,4 @@ if uploaded_file is not None:
         output = model(img_tensor)
         pred = torch.argmax(output, 1).item()
 
-st.success(f"Predicted: {class_names[pred]} (Class ID: {pred})")
+    st.success(f"Predicted: {class_names[pred]} (Class ID: {pred})")
